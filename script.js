@@ -3,28 +3,30 @@ let votos = 0
 const boton = document.getElementById("votar")
 const textoVotos = document.getElementById("contador")
 
-boton.addEventListener("click", function(){
+boton.addEventListener("click", function () {
 
-votos = votos + 1
+    votos = votos + 1
 
-textoVotos.innerText = "Votos: " + votos
-
-console.log("voto registrado")
+    textoVotos.innerText = "Votos: " + votos
 
 })
 
 
 const form = document.getElementById("formPropuesta")
+const mensaje = document.getElementById("mensaje")
 
-form.addEventListener("submit", function(e){
+form.addEventListener("submit",function(event) {
+  event.preventDefault(); 
 
-let nombre = document.getElementById("nombre").value
-let idea = document.getElementById("idea").value
+    let nombre = document.getElementById("nombre").value
+    let idea = document.getElementById("idea").value
 
-if(nombre = "" || idea == ""){
+    if (nombre == "" || idea == "") {
 
-document.getElementById("mensaje").innerText = "Completa todos los campos"
+        mensaje.innerText = "Completa todos los campos"
 
-}
+    } else {
+        mensaje.innerText = "Completado!"
+    }
 
 })
