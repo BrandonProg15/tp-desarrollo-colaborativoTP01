@@ -1,7 +1,14 @@
+<<<<<<< HEAD
 body {
     font-family: Arial, sans-serif;
     margin: 0;
     background: #f4f4f4;
+=======
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f4f4;
+>>>>>>> feature-html
 }
 
 .navbar {
@@ -13,10 +20,17 @@ body {
     padding: 15px;
 }
 
+<<<<<<< HEAD
 nav a {
     color: white;
     margin-left: 15px;
     text-decoration: none;
+=======
+nav a{
+color:white;
+margin-left:15px;
+text-decoration:none;
+>>>>>>> feature-html
 }
 
 .hero {
@@ -51,8 +65,12 @@ input {
     margin-bottom: 10px;
 }
 
+<<<<<<< HEAD
 #martu,
 #brandon {
+=======
+#martu, #brandon {
+>>>>>>> feature-html
     width: 301px;
     height: 200px;
 }
@@ -61,18 +79,27 @@ input {
     text-align: center;
 }
 
+<<<<<<< HEAD
 .brandon_div,
 .martu_div {
+=======
+.brandon_div, .martu_div{
+>>>>>>> feature-html
     margin-left: 10%;
     margin-right: 10%;
     text-align: center;
 }
 
+<<<<<<< HEAD
 .div_creadores {
+=======
+.div_creadores{
+>>>>>>> feature-html
     display: flex;
     justify-content: center;
 }
 
+<<<<<<< HEAD
 footer {
     text-align: center;
     margin-top: 50px;
@@ -84,3 +111,12 @@ footer {
 .propuesta {
     text-align: center;
 }
+=======
+footer{
+text-align:center;
+margin-top:50px;
+padding:20px;
+background:#003366;
+color:white;
+}
+>>>>>>> feature-html
